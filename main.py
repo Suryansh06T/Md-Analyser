@@ -42,7 +42,5 @@ def main():
         print("Vault is empty or could not be parsed.")
 
 
-from main import main
-
 if __name__ == "__main__":
     main()
