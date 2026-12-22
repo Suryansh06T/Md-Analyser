@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+tracker_metrics.db
+output/
+.venv/
+venv/
+*.log
+.DS_Store
